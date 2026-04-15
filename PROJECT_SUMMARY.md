@@ -9,7 +9,7 @@ CodeSage Navigator is a production-ready Electron application designed for local
 - **Deep File Analysis:** Automatic generation of summaries, architecture insights, and code improvement suggestions for individual files.
 - **CodeSage Local Agent:** A standalone WebSocket-based backend for high-performance terminal operations and filesystem tasks.
 - **Dependency Mapping:** Visual representation of module relationships using Mermaid.js diagrams with zoom/pan controls.
-- **Multi-LLM Support:** Seamless integration with Google Gemini, Groq (Llama 3), and local Ollama models.
+- **Multi-LLM Support:** Seamless integration with Google Gemini, Groq (Llama 3)
 - **Modern UI/UX:** A sleek, responsive interface built with React and Tailwind CSS, featuring dark mode, persistent chat history, and intuitive navigation.
 
 ## 🛠 Tech Stack
