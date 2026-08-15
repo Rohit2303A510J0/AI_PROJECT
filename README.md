@@ -57,5 +57,5 @@ CodeSage Navigator is an advanced AI-powered codebase exploration and analysis t
 
 ## Contributing
 
-We welcome contributions! Please see our contributing guidelines for more details.
+We welcome contributions! 
 
